@@ -34,7 +34,7 @@ setupVbenVxeTable({
         showOverflow: true,
         pagerConfig: {
           // 默认条数
-          pageSize: 10,
+          pageSize: 20,
           // 分页可选条数
           pageSizes: [10, 20, 30, 40, 50],
         },

@@ -55,6 +55,8 @@ export const formSchema: FormSchemaGetter = () => [
       options: [
         { label: '单表(增删改查)', value: 'crud' },
         { label: '树表(增删改查)', value: 'tree' },
+        { label: '单表(增删改查)-Vben', value: 'vben5_crud' },
+        { label: '树表(增删改查)-Vben', value: 'vben5_tree' },
       ],
     },
     defaultValue: 'crud',
@@ -68,7 +70,8 @@ export const formSchema: FormSchemaGetter = () => [
       getPopupContainer,
     },
     dependencies: {
-      show: (values) => values.tplCategory === 'tree',
+      show: (values) =>
+        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree',
       triggerFields: ['tplCategory'],
     },
     fieldName: 'treeCode',
@@ -82,7 +85,8 @@ export const formSchema: FormSchemaGetter = () => [
       allowClear: false,
     },
     dependencies: {
-      show: (values) => values.tplCategory === 'tree',
+      show: (values) =>
+        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree',
       triggerFields: ['tplCategory'],
     },
     fieldName: 'treeParentCode',
@@ -96,7 +100,8 @@ export const formSchema: FormSchemaGetter = () => [
       allowClear: false,
     },
     dependencies: {
-      show: (values) => values.tplCategory === 'tree',
+      show: (values) =>
+        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree',
       triggerFields: ['tplCategory'],
     },
     fieldName: 'treeName',
