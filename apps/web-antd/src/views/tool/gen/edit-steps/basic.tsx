@@ -53,10 +53,12 @@ export const formSchema: FormSchemaGetter = () => [
       allowClear: false,
       getPopupContainer,
       options: [
-        { label: '单表(增删改查)', value: 'crud' },
-        { label: '树表(增删改查)', value: 'tree' },
-        { label: '单表(增删改查)-Vben', value: 'vben5_crud' },
-        { label: '树表(增删改查)-Vben', value: 'vben5_tree' },
+        { label: '单表', value: 'crud' },
+        { label: '树表', value: 'tree' },
+        { label: '单表-Vben', value: 'vben5_crud' },
+        { label: '树表-Vben', value: 'vben5_tree' },
+        { label: '单表-Vben-drawer', value: 'vben5_drawer_crud' },
+        { label: '树表-Vben-drawer', value: 'vben5_drawer_tree' },
       ],
     },
     defaultValue: 'crud',
@@ -71,7 +73,7 @@ export const formSchema: FormSchemaGetter = () => [
     },
     dependencies: {
       show: (values) =>
-        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree',
+        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree' || values.tplCategory === 'vben5_drawer_tree',
       triggerFields: ['tplCategory'],
     },
     fieldName: 'treeCode',
@@ -86,7 +88,7 @@ export const formSchema: FormSchemaGetter = () => [
     },
     dependencies: {
       show: (values) =>
-        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree',
+        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree'|| values.tplCategory === 'vben5_drawer_tree',
       triggerFields: ['tplCategory'],
     },
     fieldName: 'treeParentCode',
@@ -101,7 +103,7 @@ export const formSchema: FormSchemaGetter = () => [
     },
     dependencies: {
       show: (values) =>
-        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree',
+        values.tplCategory === 'tree' || values.tplCategory === 'vben5_tree' || values.tplCategory === 'vben5_drawer_tree',
       triggerFields: ['tplCategory'],
     },
     fieldName: 'treeName',

@@ -61,7 +61,7 @@ async function handleSave() {
     if (
       requestData &&
       (requestData.tplCategory === 'tree' ||
-        requestData.tplCategory === 'vben5_tree')
+        requestData.tplCategory === 'vben5_tree' || values.tplCategory === 'vben5_drawer_tree')
     ) {
       const { treeCode, treeName, treeParentCode } = requestData;
       requestData.params = {
