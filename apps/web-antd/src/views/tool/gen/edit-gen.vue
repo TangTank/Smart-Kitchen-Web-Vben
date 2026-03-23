@@ -58,11 +58,7 @@ async function handleSave() {
     // 从表格获取最新的
     requestData.columns = genConfigRef.value?.getTableRecords() ?? [];
     // 树表需要添加这个参数
-    if (
-      requestData &&
-      (requestData.tplCategory === 'tree' ||
-        requestData.tplCategory === 'vben5_tree' || values.tplCategory === 'vben5_drawer_tree')
-    ) {
+    if (requestData && (requestData.tplCategory === 'tree' || requestData.tplCategory === 'vben5-tree')) {
       const { treeCode, treeName, treeParentCode } = requestData;
       requestData.params = {
         treeCode,
